@@ -4,7 +4,7 @@
 
 I come from operations, not engineering. I work out what's really going wrong, decide the rules, and direct AI to build the tool. People stay in charge of the decisions that matter. I build as **Suit Yourself Solutions**.
 
-Everything below uses made-up companies and customers.
+**About these demos:** they're portfolio versions with made-up companies and customers, not production systems. The systems I build for real companies, and their data, stay private.
 
 ---
 
