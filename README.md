@@ -8,6 +8,30 @@ Everything below uses made-up companies and customers.
 
 ---
 
+## One Customer, Five Systems
+
+**The problem:** five systems each have their own ID for the same customer. Match them by name and one business's data lands on another.
+
+**What I built:** a tool that links only what it can prove, asks a person about the rest, and lets you try to break it.
+
+<a href="https://github.com/gbpolson/safe-record-matching"><img src="images/matching.png" alt="A telephone switchboard with a row for each of five systems. Cords join each customer's records, and two red ones are in the wrong holes" width="640"></a>
+
+<a href="https://github.com/gbpolson/safe-record-matching"><img src="images/code.svg" alt="See how One Customer, Five Systems works"></a>
+
+---
+
+## Team Action Center
+
+**The problem:** calls, texts, emails and tickets pile up in different places, and the customer who went quiet gets forgotten.
+
+**What I built:** one ranked list that says why each thing is on it, a setup checklist for every customer, and a place to ask questions. AI drafts the reply. Only a person can send it.
+
+<img src="images/action.png" alt="A ranked list of work with a reason on every row, next to a customer's conversation and a drafted reply" width="640">
+
+**Code and live demo coming soon.**
+
+---
+
 ## Suit Yourself Routes
 
 **The problem:** a family service business ran on one master spreadsheet and ten route sheets that didn't agree.
@@ -17,18 +41,6 @@ Everything below uses made-up companies and customers.
 <a href="https://github.com/gbpolson/suit-yourself-routes"><img src="images/routes.png" alt="Suggested routes for three drivers on a map, with weekly miles before and after" width="640"></a>
 
 <a href="https://github.com/gbpolson/suit-yourself-routes"><img src="images/look.svg" alt="Take a look at Suit Yourself Routes"></a>
-
----
-
-## Safe Record Matching
-
-**The problem:** two systems hold the same customers, and matching them by name links some to the wrong business.
-
-**What I built:** a tool that links only on an exact ID, sends everything else to a person, and finds the bad links already there.
-
-<img src="images/matching.png" alt="A telephone switchboard where each cord links a customer to an account. Two red cords are in the wrong holes" width="640">
-
-**Live demo coming soon.**
 
 ---
 
