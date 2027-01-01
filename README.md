@@ -14,9 +14,9 @@ Everything below uses made-up companies and customers.
 
 **What I built:** a tool that links only what it can prove, asks a person about the rest, and lets you try to break it.
 
-<a href="https://github.com/gbpolson/safe-record-matching"><img src="images/matching.png" alt="A telephone switchboard with a row for each of five systems. Cords join each customer's records, and two red ones are in the wrong holes" width="640"></a>
+<a href="https://gbpolson.github.io/safe-record-matching/"><img src="images/matching.png" alt="A telephone switchboard with a row for each of five systems. Cords join each customer's records, and two red ones are in the wrong holes" width="640"></a>
 
-<a href="https://github.com/gbpolson/safe-record-matching"><img src="images/code.svg" alt="See how One Customer, Five Systems works"></a>
+<a href="https://gbpolson.github.io/safe-record-matching/"><img src="images/demo.svg" alt="Try the live demo of One Customer, Five Systems"></a> <a href="https://github.com/gbpolson/safe-record-matching"><img src="images/code.svg" alt="See how One Customer, Five Systems works"></a>
 
 ---
 
@@ -26,9 +26,9 @@ Everything below uses made-up companies and customers.
 
 **What I built:** one ranked list that says why each thing is on it, a setup checklist for every customer, and a place to ask questions. AI drafts the reply. Only a person can send it.
 
-<a href="https://github.com/gbpolson/team-action-center"><img src="images/action.png" alt="A ranked list of work with a reason on every row, next to a customer's conversation and a drafted reply" width="640"></a>
+<a href="https://gbpolson.github.io/team-action-center/"><img src="images/action.png" alt="A ranked list of work with a reason on every row, next to a customer's conversation and a drafted reply" width="640"></a>
 
-<a href="https://github.com/gbpolson/team-action-center"><img src="images/code.svg" alt="See how Team Action Center works"></a>
+<a href="https://gbpolson.github.io/team-action-center/"><img src="images/demo.svg" alt="Try the live demo of Team Action Center"></a> <a href="https://github.com/gbpolson/team-action-center"><img src="images/code.svg" alt="See how Team Action Center works"></a>
 
 ---
 
