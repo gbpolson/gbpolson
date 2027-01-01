@@ -14,9 +14,9 @@ I come from operations, not engineering. I work out what's really going wrong, d
 
 **What I built:** one app for the office and the drivers, with routes, customers, a billing check and a route planner.
 
-<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz" target="_blank"><img src="images/routes.png" alt="Suggested routes for three drivers on a map, with weekly miles before and after" width="640"></a>
+<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz"><img src="images/routes.png" alt="Suggested routes for three drivers on a map, with weekly miles before and after" width="640"></a>
 
-<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz" target="_blank"><img src="images/demo.svg" alt="Try the live demo of Suit Yourself Routes"></a> <a href="https://github.com/gbpolson/suit-yourself-routes"><img src="images/code.svg" alt="See how Suit Yourself Routes works"></a>
+<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz"><img src="images/demo.svg" alt="Try the live demo of Suit Yourself Routes"></a> <a href="https://github.com/gbpolson/suit-yourself-routes"><img src="images/code.svg" alt="See how Suit Yourself Routes works"></a>
 
 ---
 
