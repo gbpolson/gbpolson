@@ -4,7 +4,19 @@
 
 I come from operations, not engineering. I work out what's really going wrong, decide the rules, and direct AI to build the tool. People stay in charge of the decisions that matter. I build as **Suit Yourself Solutions**.
 
-**About these demos:** every company and customer in them is made up. The first two are portfolio versions, not production systems. Suit Yourself Routes is my own product, opened with a sample company. The systems I build for real companies, and their data, stay private.
+**About these demos:** every company and customer in them is made up. Suit Yourself Routes is my own product, opened with a sample company. The other two are portfolio versions, not production systems. The systems I build for real companies, and their data, stay private.
+
+---
+
+## Suit Yourself Routes
+
+**The problem:** a family service business ran on one master spreadsheet and ten route sheets that didn't agree.
+
+**What I built:** one app for the office and the drivers, with routes, customers, a billing check and a route planner.
+
+<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz" target="_blank"><img src="images/routes.png" alt="Suggested routes for three drivers on a map, with weekly miles before and after" width="640"></a>
+
+<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz" target="_blank"><img src="images/demo.svg" alt="Try the live demo of Suit Yourself Routes"></a> <a href="https://github.com/gbpolson/suit-yourself-routes"><img src="images/code.svg" alt="See how Suit Yourself Routes works"></a>
 
 ---
 
@@ -29,18 +41,6 @@ I come from operations, not engineering. I work out what's really going wrong, d
 <a href="https://gbpolson.github.io/team-action-center/"><img src="images/action.png" alt="A ranked list of work with a reason on every row, next to a customer's conversation and a drafted reply" width="640"></a>
 
 <a href="https://gbpolson.github.io/team-action-center/"><img src="images/demo.svg" alt="Try the live demo of Team Action Center"></a> <a href="https://github.com/gbpolson/team-action-center"><img src="images/code.svg" alt="See how Team Action Center works"></a>
-
----
-
-## Suit Yourself Routes
-
-**The problem:** a family service business ran on one master spreadsheet and ten route sheets that didn't agree.
-
-**What I built:** one app for the office and the drivers, with routes, customers, a billing check and a route planner.
-
-<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz"><img src="images/routes.png" alt="Suggested routes for three drivers on a map, with weekly miles before and after" width="640"></a>
-
-<a href="https://presence-center.vercel.app/demo/roxjuwvEd3mQy3g6xzemh_Cz"><img src="images/demo.svg" alt="Try the live demo of Suit Yourself Routes"></a> <a href="https://github.com/gbpolson/suit-yourself-routes"><img src="images/code.svg" alt="See how Suit Yourself Routes works"></a>
 
 ---
 
