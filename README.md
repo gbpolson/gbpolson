@@ -26,9 +26,9 @@ Everything below uses made-up companies and customers.
 
 **What I built:** one ranked list that says why each thing is on it, a setup checklist for every customer, and a place to ask questions. AI drafts the reply. Only a person can send it.
 
-<img src="images/action.png" alt="A ranked list of work with a reason on every row, next to a customer's conversation and a drafted reply" width="640">
+<a href="https://github.com/gbpolson/team-action-center"><img src="images/action.png" alt="A ranked list of work with a reason on every row, next to a customer's conversation and a drafted reply" width="640"></a>
 
-**Code and live demo coming soon.**
+<a href="https://github.com/gbpolson/team-action-center"><img src="images/code.svg" alt="See how Team Action Center works"></a>
 
 ---
 
